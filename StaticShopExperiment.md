@@ -1,11 +1,10 @@
-#summary Understanding StaticShopExperiment
-
-= StaticShopExperiment =
+# StaticShopExperiment
+_Understanding StaticShopExperiment_
 
 This experiment is easy to understand because all machines, jobs and their routes are known in advance since they are read from a text file.
 
 First, create a new text file called `sse_inst.txt` (or any other name) and insert the following definitions of three machines, two routes and three jobs into it:
-{{{
+```
 # number of machines
 3
 
@@ -29,7 +28,7 @@ jobs
               1              0          0        1
               1            500          0        1
               2            550          0        1
-}}}
+```
 
 Then, create the actual experiment using the wizard, making sure to use `StaticShopExperiment` as the class name.
 

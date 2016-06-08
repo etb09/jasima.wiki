@@ -1,6 +1,5 @@
-#summary Using the MS Excel file format
-
-= Saving results in an Excel file =
+# Saving results in an Excel file
+_Using the MS Excel file format_
 
 A tabular structure lends itself well to the presentation of the parameters and results of an experiment execution for many reasons:
 Borwsing a spreadsheet is fast and convenient, calculations can be made on-the-fly and modern spread sheet applications can easily handle huge amounts of data.
@@ -10,7 +9,7 @@ It does not make a difference if the experiment itself is created from code, des
 
 <wiki:comment>TODO explain sheets and tables</wiki:comment>
 
-= Configuring an experiment from an Excel file =
+# Configuring an experiment from an Excel file
 
 Jasima can also read in experiment conigurations from Excel files.
 Currently, only `CompoundConfExperiment`, `FullFactorialExperiment` and their subclasses are supported.
@@ -19,7 +18,7 @@ The experiment type can be configured in three different ways:
  # Explicitly:  Otherwise, if there is a parameters sheet and it specifies an experiment, it is used.
  # By deduction:  Otherwise, if only one of the sheets 'configurations' and 'parameters' exists, a `CompoundConfExperiment` or a `FullFactorialExperiment` is created.
 
-== Specifying values ==
+## Specifying values
 
 While Java has literally thousands of different types, Excel naturally can not directly represent any type found in Java.
 The primitive types and String can easily be represented by text and numeric cells and will be converted as needed.
@@ -27,7 +26,7 @@ If a date cell is encountered, its value is converted to a Unix timestamp.
 If any other type is required, a text cell must be used.
 It may either contain a class name, in which case its default constructor is used, or a file name, in which case the XML file of that name will be deserialized.
 
-== The 'parameters' sheet ==
+## The 'parameters' sheet
 
 This optional sheet is used to configure the `AbstractMultiExperiment`.
 Only the first two columns are used, and each row must form a key-value pair.
@@ -40,7 +39,7 @@ Example:
 || *baseExperiment* || `mimac03.jasima` ||
 || *maxConfigurations* || 20 ||
 
-== The 'configurations' sheet ==
+## The 'configurations' sheet
 
 This sheet must be present when a `CompoundConfExperiment` is used.
 The first row contains the properties of the base experiment that will be changed, while each following row is one configuration of the base experiment to be run.

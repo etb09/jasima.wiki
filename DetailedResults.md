@@ -1,6 +1,5 @@
-#summary Results Subdivided by Test Problem.
-
-= Results =
+# Results
+_Results Subdivided by Test Problem._
 
 The tables below show the performance of the [HeuristicsDescription tested dispatching rules], measured by the Mean Flow Time (*MFT*) and the Performance Index (*PI*), i.e. the mean flow time normalised by the performance of the SPT rule, for each of the [ProblemsDescription 16 test problems]. The first table shows the results relating to the eight job shop problems, followed by an analog table for the flow shop problems.
 

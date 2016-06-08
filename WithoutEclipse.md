@@ -1,14 +1,14 @@
-#summary Using Jasima without Eclipse
+# Using Jasima without Eclipse
 
-= Introduction =
+## Introduction
 
 Although Jasima can be integrated into the Eclipse IDE using a plugin, it does not depend on Eclipse and can be used on its own.
 Maven is not strictly required to use Jasima either, but will simplify installation and updates of Jasima and all its dependencies.
 There is no documentation for using Jasima without Maven.
 
-= Using Jasima in a Maven project =
+## Using Jasima in a Maven project
 When inserted into the `pom.xml`, the following snippet will add Jasima as a dependency:
-{{{
+```xml
 <repositories>
 	<repository>
 		<id>jasima-rep</id>
@@ -22,10 +22,10 @@ When inserted into the `pom.xml`, the following snippet will add Jasima as a dep
 		<version>0.0.1-SNAPSHOT</version>
 	</dependency>
 </dependencies>
-}}}
+```
 
-= Running an experiment from Java code =
-{{{
+## Running an experiment from Java code
+```java
 package tutorial;
 
 import jasima.core.experiment.Experiment;
@@ -38,9 +38,9 @@ public class Main {
 		e.printResults();
 	}
 }
-}}}
+```
 
-= Running an experiment in XML format =
-{{{
+## Running an experiment in XML format
+```shell
 mvn compile exec:java -Dexec.mainClass=jasima.core.util.XmlExperimentRunner -Dexec.args=<experimentFile>
-}}}
+```

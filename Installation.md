@@ -36,4 +36,4 @@ Click on “Yes” to confirm that you want to reset the perspective.
 
 ![images/Install9.png](images/Install9.png)
 
-You should now be able to create a new jasima® project by clicking on “File > New > Jasima Project”, and thus proceed with [CreatingExperiments creating a new simulation experiment].
+You should now be able to create a new jasima® project by clicking on “File > New > Jasima Project”, and thus proceed with [creating a new simulation experiment](CreatingExperiments).

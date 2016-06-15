@@ -22,4 +22,4 @@ Your experiment will appear in the project tree in the Eclipse Package Explorer.
 
 ![images/CreateExp4.png](images/CreateExp4.png)
 
-For instructions on how to use the GUI, please proceed with the section on [RunningExperiments running a simulation experiment using jasima® GUI].
+For instructions on how to use the GUI, please proceed with the section on [running a simulation experiment using jasima® GUI](RunningExperiments).

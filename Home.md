@@ -1,5 +1,4 @@
 # Getting Started
-_Getting Started with jasima®._
 
 This tutorial will guide you through the initial steps of installing and using jasima® to create and run simulation experiments of an existing experiment class, and covers
 
